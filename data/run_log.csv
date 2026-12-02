@@ -406,3 +406,18 @@ run_id,run_at_utc,carrier,segment,url,fetch,status,plans_parsed,plans_written,is
 20261201T000748,2026-12-01T00:11:28Z,PhoneBox,Postpaid,https://phoneboxmobile.ca/plans,http,OK,4,4,
 20261201T000748,2026-12-01T00:11:31Z,PhoneBox,Prepaid,https://phoneboxmobile.ca/plans?plan-type=prepaid,http,OK,2,2,
 20261201T000748,2026-12-01T00:11:34Z,PhoneBox,Mixed,https://welcome.gophonebox.com/hi-canada/,http,OK,10,10,
+20261202T090325,2026-12-02T09:03:25Z,TELUS,Postpaid,https://www.telus.com/en/shop/mobility/plans/bring-your-own-device,headless,FAILED - kept previous data,4,0,"needed 3 attempts | only 4 usable Postpaid plans parsed, expected at least 5 | plan no longer seen: 5G+ Complete - US-Mex Roaming | plan no longer seen: 5G+ Select - Nationwide"
+20261202T090325,2026-12-02T09:04:23Z,Bell,Postpaid,https://www.bell.ca/Mobility/Cell_phone_plans,headless,OK,3,3,
+20261202T090325,2026-12-02T09:04:39Z,Rogers,Postpaid,https://www.rogers.com/plans,http,FAILED - kept previous data,3,0,"needed 3 attempts | only 1 usable Postpaid plans parsed, expected at least 4 | 5G+ Essentials: price moved 60.0 -> 40 | 5G+ Popular: price moved 75.0 -> 50 | plan no longer seen: 5G+ Lite"
+20261202T090325,2026-12-02T09:04:42Z,Fido,Postpaid,https://www.fido.ca/phones/bring-your-own-device,headless,OK,3,3,
+20261202T090325,2026-12-02T09:05:01Z,Koodo,Postpaid,https://www.koodomobile.com/en/shop/mobility/plans/bring-your-own-phone,headless,OK,9,9,
+20261202T090325,2026-12-02T09:05:16Z,Koodo,Prepaid,https://www.koodomobile.com/en/prepaid-plans,headless,OK,5,5,
+20261202T090325,2026-12-02T09:05:28Z,Freedom,Postpaid,https://shop.freedommobile.ca/en-CA/plans,headless,OK,9,9,
+20261202T090325,2026-12-02T09:05:40Z,Freedom,Prepaid,https://shop.freedommobile.ca/en-CA/prepaid-plans,headless,OK,6,6,
+20261202T090325,2026-12-02T09:05:52Z,Virgin Plus,Postpaid,https://www.virginplus.ca/en/plans/postpaid.html#!/BYOP/research,headless,OK,6,6,needed 3 attempts | 
+20261202T090325,2026-12-02T09:06:51Z,Kini Mobile,Prepaid,https://www.kinimobile.com/ca/en/plans,headless,OK,4,4,
+20261202T090325,2026-12-02T09:07:03Z,CTExcel,Prepaid,https://www.ctexcel.ca/newversion/home,headless,OK,5,5,
+20261202T090325,2026-12-02T09:07:17Z,CTExcel,Postpaid,https://www.ctexcel.ca/newversion/home,headless,OK,3,3,
+20261202T090325,2026-12-02T09:07:34Z,PhoneBox,Postpaid,https://phoneboxmobile.ca/plans,http,OK,4,4,
+20261202T090325,2026-12-02T09:07:37Z,PhoneBox,Prepaid,https://phoneboxmobile.ca/plans?plan-type=prepaid,http,OK,2,2,
+20261202T090325,2026-12-02T09:07:40Z,PhoneBox,Mixed,https://welcome.gophonebox.com/hi-canada/,http,OK,10,10,
