@@ -601,3 +601,18 @@ run_id,run_at_utc,carrier,segment,url,fetch,status,plans_parsed,plans_written,is
 20261215T084303,2026-12-15T08:45:44Z,PhoneBox,Postpaid,https://phoneboxmobile.ca/plans,http,OK,4,4,
 20261215T084303,2026-12-15T08:45:48Z,PhoneBox,Prepaid,https://phoneboxmobile.ca/plans?plan-type=prepaid,http,OK,2,2,
 20261215T084303,2026-12-15T08:45:51Z,PhoneBox,Mixed,https://welcome.gophonebox.com/hi-canada/,http,OK,10,10,
+20261216T050340,2026-12-16T05:03:40Z,TELUS,Postpaid,https://www.telus.com/en/shop/mobility/plans/bring-your-own-device,headless,OK,6,6,
+20261216T050340,2026-12-16T05:03:55Z,Bell,Postpaid,https://www.bell.ca/Mobility/Cell_phone_plans,headless,OK,3,3,
+20261216T050340,2026-12-16T05:04:10Z,Rogers,Postpaid,https://www.rogers.com/plans,http,OK,4,4,
+20261216T050340,2026-12-16T05:04:13Z,Fido,Postpaid,https://www.fido.ca/phones/bring-your-own-device,headless,OK with review flags,3,3,plan no longer seen: Canada-Wide 5G 20GB
+20261216T050340,2026-12-16T05:04:32Z,Koodo,Postpaid,https://www.koodomobile.com/en/shop/mobility/plans/bring-your-own-phone,headless,OK,9,9,
+20261216T050340,2026-12-16T05:04:47Z,Koodo,Prepaid,https://www.koodomobile.com/en/prepaid-plans,headless,OK,5,5,
+20261216T050340,2026-12-16T05:04:59Z,Freedom,Postpaid,https://shop.freedommobile.ca/en-CA/plans,headless,OK,9,9,
+20261216T050340,2026-12-16T05:05:12Z,Freedom,Prepaid,https://shop.freedommobile.ca/en-CA/prepaid-plans,headless,OK,6,6,
+20261216T050340,2026-12-16T05:05:25Z,Virgin Plus,Postpaid,https://www.virginplus.ca/en/plans/postpaid.html#!/BYOP/research,headless,OK with review flags,6,6,needed 2 attempts | plan no longer seen: Canada-wide 5G 20GB
+20261216T050340,2026-12-16T05:06:00Z,Kini Mobile,Prepaid,https://www.kinimobile.com/ca/en/plans,headless,OK,4,4,
+20261216T050340,2026-12-16T05:06:12Z,CTExcel,Prepaid,https://www.ctexcel.ca/newversion/home,headless,OK,5,5,
+20261216T050340,2026-12-16T05:06:27Z,CTExcel,Postpaid,https://www.ctexcel.ca/newversion/home,headless,OK,3,3,
+20261216T050340,2026-12-16T05:06:44Z,PhoneBox,Postpaid,https://phoneboxmobile.ca/plans,http,OK,4,4,
+20261216T050340,2026-12-16T05:06:47Z,PhoneBox,Prepaid,https://phoneboxmobile.ca/plans?plan-type=prepaid,http,OK,2,2,
+20261216T050340,2026-12-16T05:06:50Z,PhoneBox,Mixed,https://welcome.gophonebox.com/hi-canada/,http,OK,10,10,
