@@ -796,3 +796,18 @@ run_id,run_at_utc,carrier,segment,url,fetch,status,plans_parsed,plans_written,is
 20261227T172428,2026-12-27T17:29:19Z,PhoneBox,Postpaid,https://phoneboxmobile.ca/plans,http,OK,4,4,
 20261227T172428,2026-12-27T17:29:22Z,PhoneBox,Prepaid,https://phoneboxmobile.ca/plans?plan-type=prepaid,http,OK,2,2,
 20261227T172428,2026-12-27T17:29:25Z,PhoneBox,Mixed,https://welcome.gophonebox.com/hi-canada/,http,OK,10,10,
+20261228T213207,2026-12-28T21:32:07Z,TELUS,Postpaid,https://www.telus.com/en/shop/mobility/plans/bring-your-own-device,headless,FAILED - kept previous data,2,0,"needed 3 attempts | only 2 usable Postpaid plans parsed, expected at least 5 | plan no longer seen: 5G+ Complete - US Roaming | plan no longer seen: 5G+ Complete - US-Mex Roaming | plan no longer seen: 5G+ Complete - International Explore | plan no longer seen: 5G+ Select - Nationwide"
+20261228T213207,2026-12-28T21:33:05Z,Bell,Postpaid,https://www.bell.ca/Mobility/Cell_phone_plans,headless,OK,3,3,
+20261228T213207,2026-12-28T21:33:18Z,Rogers,Postpaid,https://www.rogers.com/plans,http,OK,4,4,
+20261228T213207,2026-12-28T21:33:22Z,Fido,Postpaid,https://www.fido.ca/phones/bring-your-own-device,headless,FAILED - kept previous data,1,0,"needed 3 attempts | only 1 usable Postpaid plans parsed, expected at least 3 | plan no longer seen: Canada-Wide 5G 60GB | plan no longer seen: Canada-Wide 5G & US-Mexico Roam 60GB"
+20261228T213207,2026-12-28T21:34:31Z,Koodo,Postpaid,https://www.koodomobile.com/en/shop/mobility/plans/bring-your-own-phone,headless,OK,8,8,
+20261228T213207,2026-12-28T21:34:45Z,Koodo,Prepaid,https://www.koodomobile.com/en/prepaid-plans,headless,OK,5,5,
+20261228T213207,2026-12-28T21:34:58Z,Freedom,Postpaid,https://shop.freedommobile.ca/en-CA/plans,headless,OK,9,9,
+20261228T213207,2026-12-28T21:35:10Z,Freedom,Prepaid,https://shop.freedommobile.ca/en-CA/prepaid-plans,headless,OK,6,6,
+20261228T213207,2026-12-28T21:35:23Z,Virgin Plus,Postpaid,https://www.virginplus.ca/en/plans/postpaid.html#!/BYOP/research,headless,OK,6,6,needed 2 attempts | 
+20261228T213207,2026-12-28T21:35:57Z,Kini Mobile,Prepaid,https://www.kinimobile.com/ca/en/plans,headless,OK,4,4,
+20261228T213207,2026-12-28T21:36:09Z,CTExcel,Prepaid,https://www.ctexcel.ca/newversion/home,headless,OK,5,5,
+20261228T213207,2026-12-28T21:36:23Z,CTExcel,Postpaid,https://www.ctexcel.ca/newversion/home,headless,OK,3,3,needed 2 attempts | 
+20261228T213207,2026-12-28T21:37:01Z,PhoneBox,Postpaid,https://phoneboxmobile.ca/plans,http,OK,4,4,
+20261228T213207,2026-12-28T21:37:05Z,PhoneBox,Prepaid,https://phoneboxmobile.ca/plans?plan-type=prepaid,http,OK,2,2,
+20261228T213207,2026-12-28T21:37:08Z,PhoneBox,Mixed,https://welcome.gophonebox.com/hi-canada/,http,OK,10,10,
