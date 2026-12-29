@@ -811,3 +811,18 @@ run_id,run_at_utc,carrier,segment,url,fetch,status,plans_parsed,plans_written,is
 20261228T213207,2026-12-28T21:37:01Z,PhoneBox,Postpaid,https://phoneboxmobile.ca/plans,http,OK,4,4,
 20261228T213207,2026-12-28T21:37:05Z,PhoneBox,Prepaid,https://phoneboxmobile.ca/plans?plan-type=prepaid,http,OK,2,2,
 20261228T213207,2026-12-28T21:37:08Z,PhoneBox,Mixed,https://welcome.gophonebox.com/hi-canada/,http,OK,10,10,
+20261229T185238,2026-12-29T18:52:38Z,TELUS,Postpaid,https://www.telus.com/en/shop/mobility/plans/bring-your-own-device,headless,FAILED - kept previous data,2,0,"needed 3 attempts | only 2 usable Postpaid plans parsed, expected at least 5 | plan no longer seen: 5G+ Complete - US Roaming | plan no longer seen: 5G+ Complete - US-Mex Roaming | plan no longer seen: 5G+ Complete - International Explore | plan no longer seen: 5G+ Select - Nationwide"
+20261229T185238,2026-12-29T18:53:37Z,Bell,Postpaid,https://www.bell.ca/Mobility/Cell_phone_plans,headless,OK,3,3,
+20261229T185238,2026-12-29T18:53:50Z,Rogers,Postpaid,https://www.rogers.com/plans,http,OK,4,4,
+20261229T185238,2026-12-29T18:53:54Z,Fido,Postpaid,https://www.fido.ca/phones/bring-your-own-device,headless,FAILED - kept previous data,1,0,"needed 3 attempts | only 1 usable Postpaid plans parsed, expected at least 3 | plan no longer seen: Canada-Wide 5G 60GB | plan no longer seen: Canada-Wide 5G & US-Mexico Roam 60GB"
+20261229T185238,2026-12-29T18:55:03Z,Koodo,Postpaid,https://www.koodomobile.com/en/shop/mobility/plans/bring-your-own-phone,headless,OK,8,8,
+20261229T185238,2026-12-29T18:55:17Z,Koodo,Prepaid,https://www.koodomobile.com/en/prepaid-plans,headless,OK,5,5,
+20261229T185238,2026-12-29T18:55:30Z,Freedom,Postpaid,https://shop.freedommobile.ca/en-CA/plans,headless,OK,9,9,
+20261229T185238,2026-12-29T18:55:42Z,Freedom,Prepaid,https://shop.freedommobile.ca/en-CA/prepaid-plans,headless,OK,6,6,
+20261229T185238,2026-12-29T18:55:55Z,Virgin Plus,Postpaid,https://www.virginplus.ca/en/plans/postpaid.html#!/BYOP/research,headless,OK,6,6,
+20261229T185238,2026-12-29T18:56:10Z,Kini Mobile,Prepaid,https://www.kinimobile.com/ca/en/plans,headless,OK,4,4,
+20261229T185238,2026-12-29T18:56:23Z,CTExcel,Prepaid,https://www.ctexcel.ca/newversion/home,headless,OK,5,5,
+20261229T185238,2026-12-29T18:56:37Z,CTExcel,Postpaid,https://www.ctexcel.ca/newversion/home,headless,OK,3,3,
+20261229T185238,2026-12-29T18:56:53Z,PhoneBox,Postpaid,https://phoneboxmobile.ca/plans,http,OK,4,4,
+20261229T185238,2026-12-29T18:56:56Z,PhoneBox,Prepaid,https://phoneboxmobile.ca/plans?plan-type=prepaid,http,OK,2,2,
+20261229T185238,2026-12-29T18:57:00Z,PhoneBox,Mixed,https://welcome.gophonebox.com/hi-canada/,http,OK,10,10,
